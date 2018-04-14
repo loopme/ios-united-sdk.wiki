@@ -1,7 +1,7 @@
 **360 VIDEO** / **PRELOADED VIDEO**  
 The `LoopMeAdView` class provides facilities to display a custom size ads during natural transition points in your application.
 
-![](https://github.com/loopme/sdk-ios/wiki/images/adview.gif)
+![](https://raw.githubusercontent.com/wiki/loopme/sdk-ios/images/adview.gif?token=ACxpugkuyoFMb8f3z2mlRsGakkVWgX8uks5a27jSwA%3D%3D)
 
 * Firstly you need to import LoopMeAdView.h file in your code.
 
@@ -15,13 +15,14 @@ The `LoopMeAdView` class provides facilities to display a custom size ads during
 @property (nonatomic, strong) LoopMeAdView *adView;
 ```
 
-* Initialise the LoopMe AdView using the unique appKey you received when registering your app via the [LoopMe Dashboard](https://loopme.me). For test purposes you can use test appKeys constants defined in LoopMeAdView.h
+* Initialise the LoopMe AdView using the unique appKey you received when registering your app via the [LoopMe Dashboard](https://app.loopme.com). For test purposes you can use test appKeys constants defined in LoopMeAdView.h
 (`TEST_APP_KEY_MPU`)   
   
 ```objective-c 
 CGRect adFrame = CGRectMake(0, 0, 300, 250);
-self.adView = [LoopMeAdView adViewWithAppKey:YOUR_APPKEY frame:adFrame delegate:self];
+self.adView = [LoopMeAdView adViewWithAppKey:YOUR_APPKEY frame:adFrame preferredAdTypes:LoopMeAdTypeAll delegate:self];
 ```
+* You can filter ads for every ad spot by `preferredAdTypes` parameter. See `LoopMeAdType` enum in `LoopMeAdType.h` file.
 
 * Starts loading ad content process. It is recommended triggering it in advance to have ad ready to be displayed and to be able to display instantly in your application.
 
@@ -60,7 +61,7 @@ self.adView = [LoopMeAdView adViewWithAppKey:YOUR_APPKEY frame:adFrame scrollVie
 * Enabling minimized mode. Represents copy of original ad added on top of `UIWindow`'s right-bottom corner. Minimised ad appears/disappears on the screen during scrolling when visibility of original ad is changed
 <details>
  <summary>Example</summary>
- ![](https://github.com/loopme/sdk-ios/wiki/images/minimized.gif)
+ <img src="https://raw.githubusercontent.com/wiki/loopme/sdk-ios/images/minimized.gif?token=ACxpuno6S1EUoeFLdG4TJLicZn04MTDqks5a27oOwA%3D%3D"/>
 </details>
 
 ```objective-c

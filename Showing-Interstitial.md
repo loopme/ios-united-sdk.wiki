@@ -1,7 +1,7 @@
 **360 VIDEO** / **PRELOADED VIDEO** / **RICH MEDIA** / **STATIC IMAGE**  
 The `LoopMeInterstitial` class provides the facilities to display a full-screen ad during natural transition points in your application.
 
-![](https://github.com/loopme/sdk-ios/wiki/images/interstitial.gif)
+![](https://raw.githubusercontent.com/wiki/loopme/sdk-ios/images/interstitial.gif?token=ACxpulApoYzc1X6zUiYPavNHR4VT0w1Oks5a27bqwA%3D%3D)
 
 * Firstly you need to import `LoopMeInterstitial.h` file in your code.
 
@@ -15,11 +15,12 @@ The `LoopMeInterstitial` class provides the facilities to display a full-screen 
 @property (nonatomic, strong) LoopMeInterstitial *interstitial;
 ```
 
-* Initialise the LoopMe interstitial ad using the unique appKey you received when registering your app via the [LoopMe Dashboard](https://loopme.me). For test purposes you can use test appKeys constants defined in LoopMeInterstitial.h (`TEST_APP_KEY_INTERSTITIAL_PORTRAIT` or `TEST_APP_KEY_INTERSTITIAL_LANDSCAPE`)
+* Initialise the LoopMe interstitial ad using the unique appKey you received when registering your app via the [LoopMe Dashboard](https://app.loopme.com). For test purposes you can use test appKeys constants defined in LoopMeInterstitial.h (`TEST_APP_KEY_INTERSTITIAL_PORTRAIT` or `TEST_APP_KEY_INTERSTITIAL_LANDSCAPE`).
 
 ```objective-c
-self.interstitial = [LoopMeInterstitial interstitialWithAppKey:YOUR_APPKEY delegate:self];
+self.interstitial = [LoopMeInterstitial interstitialWithAppKey:YOUR_APPKEY preferredAdTypes:LoopMeAdTypeAll delegate:self];
 ```
+* You can filter ads for every ad spot by `preferredAdTypes` parameter. See `LoopMeAdType` enum in `LoopMeAdType.h` file.
 
 * Starts loading ad content process. It is recommended triggering it in advance to have interstitial ad ready and to be able to display instantly in your application.
 

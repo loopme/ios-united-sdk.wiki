@@ -1,7 +1,7 @@
 * Open Podfile, and add your dependencies.
 
 ```
-  platform :ios, '9.0'
+  platform :ios, '10.0'
   target 'YOUR_TARGET_NAME' do
     pod 'LoopMeUnitedSDK'
   end
@@ -12,4 +12,3 @@
 ```
   $ pod install
 ```
-__IMPORTANT__ please copy `LoopMeResources.bundle` from repo to your project!
