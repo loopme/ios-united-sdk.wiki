@@ -5,43 +5,43 @@ The `LoopMeInterstitial` class provides the facilities to display a full-screen 
 
 * Firstly you need to import `LoopMeInterstitial.h` file in your code.
 
-```objective-c
+```objectivec
 #import "LoopMeInterstitial.h"
 ```
 
 * Add the property of LoopMeInterstitial type
 
-```objective-c
+```objectivec
 @property (nonatomic, strong) LoopMeInterstitial *interstitial;
 ```
 
 * Initialise the LoopMe interstitial ad using the unique appKey you received when registering your app via the [LoopMe Dashboard](https://loopme.me). For test purposes you can use test appKeys constants defined in LoopMeInterstitial.h (`TEST_APP_KEY_INTERSTITIAL_PORTRAIT` or `TEST_APP_KEY_INTERSTITIAL_LANDSCAPE`)
 
-```objective-c
+```objectivec
 self.interstitial = [LoopMeInterstitial interstitialWithAppKey:YOUR_APPKEY delegate:self];
 ```
 
 * Starts loading ad content process. It is recommended triggering it in advance to have interstitial ad ready and to be able to display instantly in your application.
 
-```objective-c
+```objectivec
 [self.interstitial loadAd];
 ```
 
 * Displaying the Interstitial. Can be user-initiated (e.g press on button) or publisher-initiated (e.g. end of game level)
 
-```objective-c
+```objectivec
 [self.interstitial showFromViewController:self];
 ```
 
 * Auto loading mode is anabled by default. After fisrt call `loadAd` automatically will be load next video. There is not necessary call `loadAd` again.
 
-```objective-c
+```objectivec
 self.interstitial.autoLoading = YES;
 ```
 
 * Check status if ad is ready to show. Show ad if it is ready.
 
-```objective-c
+```objectivec
 if (self.interstitial.isReady) {
    [self.interstitial showFromViewController:self animated:YES];
 };
@@ -49,18 +49,18 @@ if (self.interstitial.isReady) {
 
 * Disable auto loading mode. After that you should `loadAd` load next ad by yourself whenever you need it.
  
-```objective-c
+```objectivec
 self.interstitial.autoLoading = NO;
 ```
 
 * Do not load video without wi-fi. Set NO by default
  
-```objective-c
+```objectivec
 self.interstitial.doNotLoadVideoWithoutWiFi = YES;
 ```
 * Integration example:
 
-```objective-c
+```objectivec
 #import "LoopMeInterstitial.h"
 
 /* ... */  

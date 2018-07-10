@@ -3,4 +3,4 @@ An appKey is required to use the `loopme-ios-sdk`. This is a unique identifier c
 
 iOS SDK will raise size of your application on 300KB.
 
-Requires `Xcode 7` or higher, `iOS 9.0` and above. Built using `ARC`.
+Requires `Xcode 7` or higher, `iOS 10.0` and above. Built using `ARC`.
