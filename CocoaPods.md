@@ -12,4 +12,3 @@
 ```
   $ pod install
 ```
-__IMPORTANT__ please copy `LoopMeResources.bundle` from repo to your project!

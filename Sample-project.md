@@ -1,1 +1,1 @@
-Check out our [Demo](https://github.com/loopme/loopme-ios-sdk/tree/master/Demo) project as an example of `loopme-ios-sdk` integration.
+Check out our [Demo](https://github.com/loopme/ios-united-sdk/tree/master/Demo) project as an example of `loopme-ios-sdk` integration.
