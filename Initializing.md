@@ -27,3 +27,7 @@ Before start using `LoopMeSDK` you have to initialiaze it.
 LoopMeSDKConfiguration *configuration = [LoopMeSDKConfiguration new];
 configuration.doNotLoadVideoWithoutWiFi = YES;
 ```
+
+* Get SDK initialization state
+
+If you want to know LoopMe sdk's current intialization state check `LoopMeSDK.shared.isReady` property.
