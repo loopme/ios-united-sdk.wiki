@@ -58,12 +58,6 @@ self.adView = [LoopMeAdView adViewWithAppKey:YOUR_APPKEY frame:adFrame delegate:
  - (void)setAdVisible:(BOOL)visible; 
  ```
 
-* Do not load videofile without wi-fi. Set NO by default
- 
-```objectivec
-self.interstitial.doNotLoadVideoWithoutWiFi = YES;
-```
-
 **Displaying in scrollable content**
 
 **IMPORTANT**: if adView will be added to scrollable content, you should pass instance of your scrollView (f.e tableView) when initialise adView, to let it manage ad content activity (f.e pause/resumes video when ad visibility changes)

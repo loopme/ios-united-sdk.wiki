@@ -52,12 +52,6 @@ if (self.interstitial.isReady) {
 ```objectivec
 self.interstitial.autoLoading = NO;
 ```
-
-* Do not load video without wi-fi. Set NO by default
- 
-```objectivec
-self.interstitial.doNotLoadVideoWithoutWiFi = YES;
-```
 * Integration example:
 
 ```objectivec
