@@ -15,15 +15,23 @@ LoopMe SDK supports 3 cases of managing consents:
 ```swift
 LoopMeGDPRTools.sharedInstance().showGDPRWindow(from: self)
 ```
- 3. You manage users consent with your custom solution different from **GDPR Consent Framework**, then you can pass user consent by setting `true` or `false` value.<br>
+ 3. You manage users consent with your custom solution different from **GDPR Consent Framework**, then you can pass user consent by setting `true`, `false` or `string` value.<br>
 To do it call `setCustomUserConsent:`
 
 ```objectivec
 [[LoopMeGDPRTools sharedInstance] setCustomUserConsent: true];
 ```
 
+```objectivec
+    [LoopMeGDPRTools sharedInstance].userConsentString = @"true";
+```
+
 ```swift
 LoopMeGDPRTools.sharedInstance().setCustomUserConsent(true)
+```
+
+```swift
+LoopMeGDPRTools.sharedInstance().userConsentString = "true"
 ```
 
 
