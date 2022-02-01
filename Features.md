@@ -1,20 +1,20 @@
 Interstitial (full screen) ads
 <details>
      <summary>Image ads</summary>
-     <img src="https://raw.githubusercontent.com/wiki/loopme/loopme-ios-sdk/images/static.jpg"/>
+     <img src="https://raw.githubusercontent.com/wiki/loopme/android-united-sdk/assets/static.jpg"/><br/>
    </details>
  <details>
      <summary>Rich Media ads</summary>
-     <img src="https://raw.githubusercontent.com/wiki/loopme/loopme-ios-sdk/images/html.gif"/>
+     <img src="https://raw.githubusercontent.com/wiki/loopme/android-united-sdk/assets/html.gif"/>
    </details><br>
 In-stream ads<br><br>
  <details>
      <summary>Standard size ad</summary>
-     <img src="https://raw.githubusercontent.com/wiki/loopme/loopme-ios-sdk/images/adview.gif"/>
+     <img src="https://raw.githubusercontent.com/wiki/loopme/android-united-sdk/assets/simple_banner.gif"/>
    </details>
  <details>
      <summary>Minimized ad</summary>
-     <img src="https://raw.githubusercontent.com/wiki/loopme/loopme-ios-sdk/images/minimized.gif"/>
+     <img src="https://raw.githubusercontent.com/wiki/loopme/android-united-sdk/assets/simple_banner_minimized.gif"/>
    </details>
 
 Both formats support:
